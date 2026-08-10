@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://gpcoding.com.mx/">GPCoding</a> ·
-  <a href="https://fernando-paz.github.io/portfolio/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/fernando-daniel-paz-gomez">LinkedIn</a> ·
+  <a href="https://wa.me/525518113285">WhatsApp</a>
 </p>
 
 ![visitors](https://vbr.nathanchung.dev/badge?page_id=Fernando-Paz.Fernando-Paz&color=00cf00)
