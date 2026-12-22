@@ -83,11 +83,11 @@ On August 5, 2021 I founded **[GPCoding](https://gpcoding.com.mx/)**, a software
 I lead projects where **ERP, software, APIs, PostgreSQL, infrastructure, business processes and automation** converge, from diagnosis and architecture to production and continuity.
 
 ### Lytics — Odoo Developer / Consultant
-**Since 2020**  
+**Started in 2020**  
 Development and consulting across enterprise Odoo environments, including customization, implementation, integrations, databases, reporting, accounting workflows and Mexican localization.
 
 ### Vexin — Development Engineer / Odoo Developer
-**Since 2024**  
+**Started in 2024**  
 Software engineering and Odoo development for business processes, integrations and production environments.
 
 ### R2BLDG México — Odoo Developer / Consultant & Systems Lead
