@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/Fernando-Paz/Fernando-Paz/main/daniel.gif" alt="Fernando Daniel Paz Gómez" title="Fernando Daniel Paz Gómez"/>](https://fernando-paz.github.io/portfolio/)
+[<img src="header.png" alt="Daniel Paz. Business software, Odoo and automation. Odoo 13 to 20."/>](https://fernando-paz.github.io/portfolio/)
 
 # Fernando Daniel Paz Gómez
 
@@ -41,7 +41,7 @@ I design and build business software: Odoo, integrations, automation and custom 
 ## Community and certifications
 
 - AWS Certified Cloud Practitioner
-- OCA contributor for one year · OCA Days, Belgium
+- One year active in OCA · OCA Days, Belgium
 - Odoo Experience 2023, Belgium
 - Microsoft Learn Student Ambassador, 2021 to 2024
 - 2nd place, Financial Inclusion, Hackathon Fincluye Citibanamex 2019
